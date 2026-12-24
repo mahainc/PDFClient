@@ -1,0 +1,53 @@
+{
+  "path": "Sources/PDFClientLive/Writer/ScanWriter.swift",
+  "history": [
+    {
+      "markers": 6,
+      "decls_digest": "c334ea37f657a183dcf85595f11b505af6e8020668f9fb7da31a1e05249c5bdb"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "struct",
+      "name": "ScanWriter",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "write",
+      "signature": "(_ pages: [PDFClient.Page], to destination: URL)"
+    },
+    {
+      "kind": "function",
+      "name": "draw",
+      "signature": "(_ page: PDFClient.Page, on context: CGContext)"
+    },
+    {
+      "kind": "function",
+      "name": "drawInvisibly",
+      "signature": "(_ line: PDFClient.Line, in mediaBox: CGRect, on context: CGContext)"
+    },
+    {
+      "kind": "function",
+      "name": "pdfBox",
+      "signature": "(of normalized: CGRect, in mediaBox: CGRect)"
+    },
+    {
+      "kind": "function",
+      "name": "textLine",
+      "signature": "(_ text: String, fontSize: CGFloat)"
+    },
+    {
+      "kind": "enum",
+      "name": "UprightImage",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "decode",
+      "signature": "(_ imageData: Data)"
+    }
+  ],
+  "decls_digest": "c334ea37f657a183dcf85595f11b505af6e8020668f9fb7da31a1e05249c5bdb",
+  "markers": 6
+}

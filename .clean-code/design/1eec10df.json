@@ -1,0 +1,28 @@
+{
+  "path": "Sources/PDFClientLive/Live.swift",
+  "history": [
+    {
+      "markers": 0,
+      "decls_digest": "f0c55d7e900515e0252f7cce8cad1b2bb6543a032c069a8c92cf19eed595b6fa"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "f0c55d7e900515e0252f7cce8cad1b2bb6543a032c069a8c92cf19eed595b6fa",
+      "late": true
+    }
+  ],
+  "decls": [
+    {
+      "kind": "type",
+      "name": "PDFClient",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "liveValue",
+      "signature": "()"
+    }
+  ],
+  "decls_digest": "f0c55d7e900515e0252f7cce8cad1b2bb6543a032c069a8c92cf19eed595b6fa",
+  "markers": 0
+}

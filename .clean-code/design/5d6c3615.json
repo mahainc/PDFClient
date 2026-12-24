@@ -1,0 +1,51 @@
+{
+  "path": "Sources/PDFClient/Mocks.swift",
+  "history": [
+    {
+      "markers": 2,
+      "decls_digest": "4371f8fa05a891956fe743553e4e974da8276787fc059a45c022511354ea36ae"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "c531d64971be2a4ad139659302605d11f2f399ac5bac0acc3125e59d85f24365"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "72c001c28a03a22deda048e903cdd0fc50d5467ca47b7e26f1a6eb982149f0c5"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "type",
+      "name": "PDFClient",
+      "signature": "()"
+    },
+    {
+      "kind": "type",
+      "name": "DependencyValues",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "pdf",
+      "signature": "()"
+    },
+    {
+      "kind": "type",
+      "name": "PDFClient",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "happy",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "stream",
+      "signature": "(of elements: [Element])"
+    }
+  ],
+  "decls_digest": "72c001c28a03a22deda048e903cdd0fc50d5467ca47b7e26f1a6eb982149f0c5",
+  "markers": 0
+}

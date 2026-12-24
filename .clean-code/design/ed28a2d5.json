@@ -1,0 +1,28 @@
+{
+  "path": "Sources/PDFClient/Interface.swift",
+  "history": [
+    {
+      "markers": 0,
+      "decls_digest": "b138a2690b0d172f4c89c2939d7af2e0f5e7e7a71d9598db7a9fb11fe6b7693b"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "915f6ffde83fc7189e67d1e2052d56633deeb147deec85eff8a7e7d80697d814",
+      "late": true
+    }
+  ],
+  "decls": [
+    {
+      "kind": "struct",
+      "name": "PDFClient",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "search",
+      "signature": "(_ source: Source, _ query: Query)"
+    }
+  ],
+  "decls_digest": "915f6ffde83fc7189e67d1e2052d56633deeb147deec85eff8a7e7d80697d814",
+  "markers": 0
+}

@@ -1,0 +1,66 @@
+{
+  "path": "Sources/PDFClientLive/Sessions/Documents.swift",
+  "history": [
+    {
+      "markers": 5,
+      "decls_digest": "e54f99835c2e698d6e3e2d692d72f9d810efb3fa43c8b1b39f95090b3e8ce4e9"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "3c311611ad916aec8ba39b63be088409d8e6a7d9e05072458678a9fcf6b99aba"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "b150aedddf3e169109be0cc8a1f1268d467df2103f87362de59dc74fa17c83cd"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "class",
+      "name": "Documents",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "make",
+      "signature": "(_ pages: [PDFClient.Page], at destination: URL)"
+    },
+    {
+      "kind": "function",
+      "name": "properties",
+      "signature": "(of source: PDFClient.Source)"
+    },
+    {
+      "kind": "function",
+      "name": "text",
+      "signature": "(of source: PDFClient.Source)"
+    },
+    {
+      "kind": "function",
+      "name": "open",
+      "signature": "(_ source: PDFClient.Source)"
+    },
+    {
+      "kind": "function",
+      "name": "load",
+      "signature": "(_ url: URL)"
+    },
+    {
+      "kind": "function",
+      "name": "write",
+      "signature": "(_ pages: [PDFPage], to destination: URL, options: [PDFDocumentWriteOption: Any] = [:])"
+    },
+    {
+      "kind": "type",
+      "name": "PDFDocument",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "unlockOrThrow",
+      "signature": "(with password: String)"
+    }
+  ],
+  "decls_digest": "b150aedddf3e169109be0cc8a1f1268d467df2103f87362de59dc74fa17c83cd",
+  "markers": 0
+}

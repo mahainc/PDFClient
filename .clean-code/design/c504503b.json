@@ -1,0 +1,63 @@
+{
+  "path": "Sources/PDFClient/Models/Search.swift",
+  "history": [
+    {
+      "markers": 0,
+      "decls_digest": "4af54a9c0d8eaf87587351d4959b769dce3c2806b543ad20437531ef8cbeda45"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "4af54a9c0d8eaf87587351d4959b769dce3c2806b543ad20437531ef8cbeda45",
+      "late": true
+    }
+  ],
+  "decls": [
+    {
+      "kind": "type",
+      "name": "PDFClient",
+      "signature": "()"
+    },
+    {
+      "kind": "struct",
+      "name": "Query",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(text: String, limit: Int = Query.defaultLimit)"
+    },
+    {
+      "kind": "struct",
+      "name": "Match",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(pageIndex: Int, text: String, bounds: CGRect)"
+    },
+    {
+      "kind": "struct",
+      "name": "ThumbnailRequest",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(pageIndices: [Int]? = nil, maxSize: CGSize)"
+    },
+    {
+      "kind": "struct",
+      "name": "Thumbnail",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(pageIndex: Int, imageData: Data)"
+    }
+  ],
+  "decls_digest": "4af54a9c0d8eaf87587351d4959b769dce3c2806b543ad20437531ef8cbeda45",
+  "markers": 0
+}

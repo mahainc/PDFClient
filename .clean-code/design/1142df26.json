@@ -1,0 +1,102 @@
+{
+  "path": "Sources/PDFClientLive/Sessions/Documents+Editing.swift",
+  "history": [
+    {
+      "markers": 11,
+      "decls_digest": "004336eaddea3b23e1a66ef40d8dec686411e8e3175455c584a954ee1725bfe7"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "2ce909f7bde2eee120f166abbbd9faf208bd7bfa09ab22863e28a032683b04e5"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "type",
+      "name": "Documents",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "merge",
+      "signature": "(_ sources: [PDFClient.Source], into destination: URL)"
+    },
+    {
+      "kind": "function",
+      "name": "extract",
+      "signature": "(_ pageIndices: [Int], from source: PDFClient.Source, into destination: URL)"
+    },
+    {
+      "kind": "function",
+      "name": "edit",
+      "signature": "(_ source: PDFClient.Source, applying operations: [PDFClient.Edit], into destination: URL)"
+    },
+    {
+      "kind": "function",
+      "name": "lock",
+      "signature": "(_ source: PDFClient.Source, with passwords: PDFClient.Passwords, into destination: URL)"
+    },
+    {
+      "kind": "function",
+      "name": "unlock",
+      "signature": "(_ source: PDFClient.Source, into destination: URL)"
+    },
+    {
+      "kind": "function",
+      "name": "compress",
+      "signature": "(_ source: PDFClient.Source, to quality: PDFClient.Quality, into destination: URL)"
+    },
+    {
+      "kind": "function",
+      "name": "stamp",
+      "signature": "(_ stamp: PDFClient.Stamp, on source: PDFClient.Source, into destination: URL)"
+    },
+    {
+      "kind": "type",
+      "name": "PDFDocument",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "copiedPages",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "page",
+      "signature": "(checkedAt index: Int)"
+    },
+    {
+      "kind": "type",
+      "name": "PDFPage",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "copiedPage",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "apply",
+      "signature": "(_ operation: PDFClient.Edit)"
+    },
+    {
+      "kind": "function",
+      "name": "checkContains",
+      "signature": "(_ index: Int)"
+    },
+    {
+      "kind": "type",
+      "name": "PDFClient",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "writeOptions",
+      "signature": "()"
+    }
+  ],
+  "decls_digest": "2ce909f7bde2eee120f166abbbd9faf208bd7bfa09ab22863e28a032683b04e5",
+  "markers": 0
+}

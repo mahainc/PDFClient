@@ -1,0 +1,43 @@
+{
+  "path": "Sources/PDFClient/Models/Page.swift",
+  "history": [
+    {
+      "markers": 0,
+      "decls_digest": "cad2c84ccd038bd1c311c00de9b332965b4c2167481057ae6b645085ff69169d"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "cad2c84ccd038bd1c311c00de9b332965b4c2167481057ae6b645085ff69169d",
+      "late": true
+    }
+  ],
+  "decls": [
+    {
+      "kind": "type",
+      "name": "PDFClient",
+      "signature": "()"
+    },
+    {
+      "kind": "struct",
+      "name": "Page",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(imageData: Data, lines: [Line] = [], size: CGSize? = nil)"
+    },
+    {
+      "kind": "struct",
+      "name": "Line",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(text: String, boundingBox: CGRect)"
+    }
+  ],
+  "decls_digest": "cad2c84ccd038bd1c311c00de9b332965b4c2167481057ae6b645085ff69169d",
+  "markers": 0
+}

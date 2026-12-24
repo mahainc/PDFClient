@@ -1,0 +1,98 @@
+{
+  "path": "Tests/PDFClientTests/PDFClientTests.swift",
+  "history": [
+    {
+      "markers": 15,
+      "decls_digest": "a5846fdf0a4d69468b2202c904c371ddeda08252ccc2c807ae09403136f1fac5"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "struct",
+      "name": "PDFClientLiveTests",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "makeWritesOnePagePerImageWithItsText",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "makeRejectsNoPages",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "searchFindsTheOCRLine",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "searchStopsAtTheLimit",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "thumbnailsStreamOnePerPage",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "mergeKeepsEveryPageInOrder",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "extractKeepsOnlyTheChosenPages",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "editDeletesMovesAndRotates",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "editRejectsAPageOutOfRange",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "lockThenUnlockRoundTrips",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "lockedSourceWithAWrongPasswordFails",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "compressKeepsTheTextLayer",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "stampAddsAnAnnotation",
+      "signature": "()"
+    },
+    {
+      "kind": "struct",
+      "name": "PDFClientMockTests",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "happyStreamsMatchesAndThumbnails",
+      "signature": "()"
+    }
+  ],
+  "decls_digest": "a5846fdf0a4d69468b2202c904c371ddeda08252ccc2c807ae09403136f1fac5",
+  "markers": 15
+}

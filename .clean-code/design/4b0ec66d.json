@@ -1,0 +1,68 @@
+{
+  "path": "Sources/PDFClientUI/PDFPagesView.swift",
+  "history": [
+    {
+      "markers": 4,
+      "decls_digest": "8c7254862b61075e65c924a458c586c89f78516580c10d8d1698db3ba4d5fffa"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "struct",
+      "name": "PDFPageJump",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(pageIndex: Int, id: UUID = UUID())"
+    },
+    {
+      "kind": "struct",
+      "name": "PDFPagesView",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(url: URL, topInset: CGFloat = 0, jump: PDFPageJump? = nil)"
+    },
+    {
+      "kind": "class",
+      "name": "Coordinator",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "makeCoordinator",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "makeUIView",
+      "signature": "(context: Context)"
+    },
+    {
+      "kind": "function",
+      "name": "updateUIView",
+      "signature": "(_ view: PDFView, context: Context)"
+    },
+    {
+      "kind": "function",
+      "name": "insetPages",
+      "signature": "(of view: PDFView)"
+    },
+    {
+      "kind": "type",
+      "name": "PDFView",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "pagesScrollView",
+      "signature": "()"
+    }
+  ],
+  "decls_digest": "8c7254862b61075e65c924a458c586c89f78516580c10d8d1698db3ba4d5fffa",
+  "markers": 4
+}

@@ -1,0 +1,71 @@
+{
+  "path": "Sources/PDFClientLive/Sessions/Documents+Streams.swift",
+  "history": [
+    {
+      "markers": 5,
+      "decls_digest": "ada8f23b5d2f7305b99c4020a92eab550375e20ac5cfa211f540237a813b0132"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "3dc520e31342efd7638f8624fc13a1142b8c818eee61b639acfaca1fc19c7a95"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "ffac401721d35b952ec947deead3b25b297fa1d3fe406f3975c8b5c98af29634"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "type",
+      "name": "Documents",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "search",
+      "signature": "(_ source: PDFClient.Source, for query: PDFClient.Query)"
+    },
+    {
+      "kind": "function",
+      "name": "thumbnails",
+      "signature": "(of source: PDFClient.Source, _ request: PDFClient.ThumbnailRequest)"
+    },
+    {
+      "kind": "function",
+      "name": "cancellableStream",
+      "signature": "(_ produce: @escaping @Sendable (AsyncThrowingStream<Element, Error>.Continuation) async throws -> Void)"
+    },
+    {
+      "kind": "function",
+      "name": "yieldMatches",
+      "signature": "(of query: PDFClient.Query, in source: PDFClient.Source, to continuation: AsyncThrowingStream<PDFClient.Match, Error>.Continuation)"
+    },
+    {
+      "kind": "function",
+      "name": "yieldThumbnails",
+      "signature": "(_ request: PDFClient.ThumbnailRequest, of source: PDFClient.Source, to continuation: AsyncThrowingStream<PDFClient.Thumbnail, Error>.Continuation)"
+    },
+    {
+      "kind": "type",
+      "name": "PDFPage",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "thumbnailData",
+      "signature": "(fitting maxSize: CGSize)"
+    },
+    {
+      "kind": "type",
+      "name": "PDFSelection",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "match",
+      "signature": "(in document: PDFDocument)"
+    }
+  ],
+  "decls_digest": "ffac401721d35b952ec947deead3b25b297fa1d3fe406f3975c8b5c98af29634",
+  "markers": 0
+}

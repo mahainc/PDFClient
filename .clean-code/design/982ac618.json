@@ -1,0 +1,68 @@
+{
+  "path": "Sources/PDFClient/Models/Document.swift",
+  "history": [
+    {
+      "markers": 1,
+      "decls_digest": "719978d843eefb72dc4afba958ddc513d452da1b4d7c7853193bbd481a3cd624"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "type",
+      "name": "PDFClient",
+      "signature": "()"
+    },
+    {
+      "kind": "struct",
+      "name": "Source",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(url: URL, password: String? = nil)"
+    },
+    {
+      "kind": "struct",
+      "name": "Properties",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(pageCount: Int, isEncrypted: Bool, isLocked: Bool, title: String? = nil, author: String? = nil)"
+    },
+    {
+      "kind": "struct",
+      "name": "Passwords",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(owner: String, user: String? = nil)"
+    },
+    {
+      "kind": "struct",
+      "name": "Quality",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(encodesImagesAsJPEG: Bool, downsamplesImagesForScreen: Bool)"
+    },
+    {
+      "kind": "enum",
+      "name": "Error",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "errorDescription",
+      "signature": "()"
+    }
+  ],
+  "decls_digest": "719978d843eefb72dc4afba958ddc513d452da1b4d7c7853193bbd481a3cd624",
+  "markers": 1
+}

@@ -1,0 +1,43 @@
+{
+  "path": "Sources/PDFClient/Models/Edit.swift",
+  "history": [
+    {
+      "markers": 0,
+      "decls_digest": "13c981faf6e85ae4869ca1d5df47c49ad819761406ddc717035704c4dbf41d6b"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "13c981faf6e85ae4869ca1d5df47c49ad819761406ddc717035704c4dbf41d6b",
+      "late": true
+    }
+  ],
+  "decls": [
+    {
+      "kind": "type",
+      "name": "PDFClient",
+      "signature": "()"
+    },
+    {
+      "kind": "enum",
+      "name": "Edit",
+      "signature": "()"
+    },
+    {
+      "kind": "enum",
+      "name": "Rotation",
+      "signature": "()"
+    },
+    {
+      "kind": "struct",
+      "name": "Stamp",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(pageIndex: Int, imageData: Data, bounds: CGRect, burnsIn: Bool)"
+    }
+  ],
+  "decls_digest": "13c981faf6e85ae4869ca1d5df47c49ad819761406ddc717035704c4dbf41d6b",
+  "markers": 0
+}

@@ -1,0 +1,33 @@
+{
+  "path": "Sources/PDFClientLive/Writer/ImageStamp.swift",
+  "history": [
+    {
+      "markers": 3,
+      "decls_digest": "db8164b0f24926400f214a339859c03d1d86563fd24d853d9bdf98343e91dc84"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "class",
+      "name": "ImageStamp",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(image: CGImage, bounds: CGRect)"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(coder: NSCoder)"
+    },
+    {
+      "kind": "function",
+      "name": "draw",
+      "signature": "(with box: PDFDisplayBox, in context: CGContext)"
+    }
+  ],
+  "decls_digest": "db8164b0f24926400f214a339859c03d1d86563fd24d853d9bdf98343e91dc84",
+  "markers": 3
+}
