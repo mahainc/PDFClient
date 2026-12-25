@@ -143,6 +143,22 @@ struct PDFClientLiveTests {
         #expect(document.page(at: 0)?.annotations.isEmpty == false)
     }
 
+    @Test func aTallImageIsFittedOnWhiteBesideItWithItsText() async throws {
+        let shown = try await shownFittedPage(imageSize: Fixture.tallImageSize)
+        let text = try await client.text(PDFClient.Source(url: file("fitted")))
+        #expect(shown.isWhite(atXFraction: Fixture.besideSample, yFraction: Fixture.middleSample))
+        #expect(!shown.isWhite(atXFraction: Fixture.middleSample, yFraction: Fixture.middleSample))
+        // The image runs to the page's bottom edge, read in the bitmap's last row.
+        #expect(!shown.isWhite(atXFraction: Fixture.middleSample, yFraction: 1))
+        #expect(text[0].contains(Fixture.lineText(onPage: 0)))
+    }
+
+    @Test func aWideImageIsFittedOnWhiteAboveAndBelow() async throws {
+        let shown = try await shownFittedPage(imageSize: Fixture.wideImageSize)
+        #expect(shown.isWhite(atXFraction: Fixture.middleSample, yFraction: Fixture.aboveSample))
+        #expect(!shown.isWhite(atXFraction: Fixture.middleSample, yFraction: Fixture.middleSample))
+    }
+
     @Test func burnedInStampReadsUprightOnAQuarterTurnedPage() async throws {
         let source = try await makeScan(pageCount: 1)
         let turned = file("turned")
@@ -157,8 +173,20 @@ struct PDFClientLiveTests {
         )
         try await client.stamp(PDFClient.Source(url: turned), stamp, stamped)
         let shown = try #require(await Fixture.shownPage(of: stamped))
-        #expect(shown.isRed(atHeightFraction: Fixture.upperSample))
-        #expect(!shown.isRed(atHeightFraction: Fixture.lowerSample))
+        #expect(shown.isRed(atXFraction: Fixture.middleSample, yFraction: Fixture.upperSample))
+        #expect(!shown.isRed(atXFraction: Fixture.middleSample, yFraction: Fixture.lowerSample))
+    }
+
+    // A black image of that size on an A4 page, shown.
+    private func shownFittedPage(imageSize: CGSize) async throws -> ShownPixels {
+        let destination = file("fitted")
+        let page = PDFClient.Page(
+            imageData: Fixture.blackImageData(size: imageSize),
+            lines: [PDFClient.Line(text: Fixture.lineText(onPage: 0), boundingBox: Fixture.lineBox)],
+            size: Fixture.a4
+        )
+        try await client.make([page], destination)
+        return try #require(await Fixture.shownPage(of: destination))
     }
 
     private func file(_ name: String) -> URL {
@@ -221,8 +249,22 @@ private enum Fixture {
     // Inside the page's shown area once a landscape page is fitted into the square thumbnail.
     static let upperSample: CGFloat = 0.3
     static let lowerSample: CGFloat = 0.7
+    static let middleSample: CGFloat = 0.5
+    // Inside the A4 page fitted into the square thumbnail: left of a 1 : 3 image, above a 3 : 1 one.
+    static let besideSample: CGFloat = 0.2
+    static let aboveSample: CGFloat = 0.2
+    static let a4 = CGSize(width: 595.28, height: 841.89)
+    static let tallImageSize = CGSize(width: 100, height: 300)
+    static let wideImageSize = CGSize(width: 300, height: 100)
     private static let stampSize = CGSize(width: 100, height: 100)
     private static let thumbnailSize = CGSize(width: 200, height: 200)
+
+    static func blackImageData(size: CGSize) -> Data {
+        UIGraphicsImageRenderer(size: size).jpegData(withCompressionQuality: 1) { context in
+            UIColor.black.setFill()
+            context.fill(CGRect(origin: .zero, size: size))
+        }
+    }
 
     static func topHalfRedImageData() -> Data {
         UIGraphicsImageRenderer(size: stampSize).pngData { context in
@@ -238,7 +280,7 @@ private enum Fixture {
     }
 }
 
-// The page as shown, read back pixel by pixel down its middle column.
+// The page as shown, read back pixel by pixel.
 private struct ShownPixels {
     let pixels: [UInt8]
     let width: Int
@@ -272,11 +314,30 @@ private struct ShownPixels {
         height = imageHeight
     }
 
+    func isRed(
+        atXFraction x: CGFloat,
+        yFraction y: CGFloat
+    ) -> Bool {
+        let (red, green, blue) = color(atXFraction: x, yFraction: y)
+        return red > Self.strongChannel && green < Self.weakChannel && blue < Self.weakChannel
+    }
+
+    func isWhite(
+        atXFraction x: CGFloat,
+        yFraction y: CGFloat
+    ) -> Bool {
+        let (red, green, blue) = color(atXFraction: x, yFraction: y)
+        return min(red, green, blue) > Self.strongChannel
+    }
+
     // The bitmap's first row is the image's top row.
-    func isRed(atHeightFraction fraction: CGFloat) -> Bool {
-        let offset = (Int(CGFloat(height) * fraction) * width + width / 2) * Self.bytesPerPixel
-        let isRedStrong = pixels[offset] > Self.strongChannel
-        let areOthersWeak = pixels[offset + 1] < Self.weakChannel && pixels[offset + 2] < Self.weakChannel
-        return isRedStrong && areOthersWeak
+    private func color(
+        atXFraction x: CGFloat,
+        yFraction y: CGFloat
+    ) -> (UInt8, UInt8, UInt8) {
+        let row = min(Int(CGFloat(height) * y), height - 1)
+        let column = min(Int(CGFloat(width) * x), width - 1)
+        let offset = (row * width + column) * Self.bytesPerPixel
+        return (pixels[offset], pixels[offset + 1], pixels[offset + 2])
     }
 }

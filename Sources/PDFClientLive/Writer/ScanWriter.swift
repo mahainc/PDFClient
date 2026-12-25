@@ -4,8 +4,8 @@ import Foundation
 import ImageIO
 import PDFClient
 
-// One PDF page per image: the image fills the page, and each line is drawn over it in invisible
-// text so the PDF can be searched and copied.
+// One PDF page per image, fitted into the page's size on white with its shape kept, and each line
+// drawn over it in invisible text so the PDF can be searched and copied.
 struct ScanWriter {
     let textFontName = "Helvetica"
 
@@ -30,21 +30,39 @@ struct ScanWriter {
         let image = try UprightImage.decode(page.imageData)
         let size = page.size ?? CGSize(width: image.width, height: image.height)
         var mediaBox = CGRect(origin: .zero, size: size)
+        let imageRect = fitted(CGSize(width: image.width, height: image.height), into: mediaBox)
         context.beginPage(mediaBox: &mediaBox)
-        context.draw(image, in: mediaBox)
+        context.setFillColor(gray: 1, alpha: 1)
+        context.fill(mediaBox)
+        context.draw(image, in: imageRect)
         for line in page.lines {
-            drawInvisibly(line, in: mediaBox, on: context)
+            drawInvisibly(line, in: imageRect, on: context)
         }
         context.endPage()
+    }
+
+    // As large as fits, centred.
+    private func fitted(
+        _ imageSize: CGSize,
+        into box: CGRect
+    ) -> CGRect {
+        let scale = min(box.width / imageSize.width, box.height / imageSize.height)
+        let size = CGSize(width: imageSize.width * scale, height: imageSize.height * scale)
+        return CGRect(
+            x: box.midX - size.width / 2,
+            y: box.midY - size.height / 2,
+            width: size.width,
+            height: size.height
+        )
     }
 
     // Stretched to the line's box, so a selection in the PDF covers the words in the image.
     private func drawInvisibly(
         _ line: PDFClient.Line,
-        in mediaBox: CGRect,
+        in imageRect: CGRect,
         on context: CGContext
     ) {
-        let box = pdfBox(of: line.boundingBox, in: mediaBox)
+        let box = pdfBox(of: line.boundingBox, in: imageRect)
         let text = textLine(line.text, fontSize: box.height)
         let naturalWidth = CTLineGetTypographicBounds(text, nil, nil, nil)
         guard naturalWidth > 0 else { return }
@@ -58,16 +76,16 @@ struct ScanWriter {
         context.restoreGState()
     }
 
-    // From a top-left normalized box to PDF points, whose origin is bottom-left.
+    // From a box normalized to the image, top-left origin, to PDF points, whose origin is bottom-left.
     private func pdfBox(
         of normalized: CGRect,
-        in mediaBox: CGRect
+        in imageRect: CGRect
     ) -> CGRect {
         CGRect(
-            x: normalized.minX * mediaBox.width,
-            y: (1 - normalized.maxY) * mediaBox.height,
-            width: normalized.width * mediaBox.width,
-            height: normalized.height * mediaBox.height
+            x: imageRect.minX + normalized.minX * imageRect.width,
+            y: imageRect.minY + (1 - normalized.maxY) * imageRect.height,
+            width: normalized.width * imageRect.width,
+            height: normalized.height * imageRect.height
         )
     }
 
