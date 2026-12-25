@@ -1,0 +1,63 @@
+{
+  "path": "Sources/PDFClientUI/SignaturePad.swift",
+  "history": [
+    {
+      "markers": 3,
+      "decls_digest": "a0885219199a1b8970a18c9aa57992fff73805481768ea6df3eb5f5cdc2e6c2c"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "struct",
+      "name": "SignaturePad",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(inkColor: UIColor = .black, onSign: @escaping @MainActor (Data?) -> Void)"
+    },
+    {
+      "kind": "class",
+      "name": "Coordinator",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(onSign: @escaping @MainActor (Data?) -> Void)"
+    },
+    {
+      "kind": "function",
+      "name": "canvasViewDrawingDidChange",
+      "signature": "(_ canvasView: PKCanvasView)"
+    },
+    {
+      "kind": "function",
+      "name": "makeCoordinator",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "makeUIView",
+      "signature": "(context: Context)"
+    },
+    {
+      "kind": "function",
+      "name": "updateUIView",
+      "signature": "(_ canvasView: PKCanvasView, context: Context)"
+    },
+    {
+      "kind": "type",
+      "name": "PKDrawing",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "signaturePNG",
+      "signature": "()"
+    }
+  ],
+  "decls_digest": "a0885219199a1b8970a18c9aa57992fff73805481768ea6df3eb5f5cdc2e6c2c",
+  "markers": 3
+}

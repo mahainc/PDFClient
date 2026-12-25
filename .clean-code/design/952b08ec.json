@@ -1,0 +1,117 @@
+{
+  "path": "Sources/PDFClientUI/PDFStampPlacementView.swift",
+  "history": [
+    {
+      "markers": 10,
+      "decls_digest": "5470603e780525706a776c4288c2595bcd210d5e66ac2b5b9b585342970f7563"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "6701c56caae671a47e5e0b14a2afa72acddf7b1432561afdf06ba642e72ec1e3"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "struct",
+      "name": "PDFPageLocation",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(url: URL, pageIndex: Int)"
+    },
+    {
+      "kind": "struct",
+      "name": "PDFStampPlacementView",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(page: PDFPageLocation, imageData: Data, onPlace: @escaping @MainActor (CGRect) -> Void)"
+    },
+    {
+      "kind": "struct",
+      "name": "Placement",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "body",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "placedPage",
+      "signature": "(_ placement: Placement)"
+    },
+    {
+      "kind": "function",
+      "name": "stamp",
+      "signature": "(_ placement: Placement, in size: CGSize)"
+    },
+    {
+      "kind": "function",
+      "name": "placementGesture",
+      "signature": "(of box: StampBox, in size: CGSize)"
+    },
+    {
+      "kind": "function",
+      "name": "commit",
+      "signature": "(_ box: StampBox)"
+    },
+    {
+      "kind": "function",
+      "name": "load",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "reportPlacement",
+      "signature": "()"
+    },
+    {
+      "kind": "struct",
+      "name": "PlacementChange",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(_ value: SimultaneousGesture<DragGesture, MagnifyGesture>.Value)"
+    },
+    {
+      "kind": "function",
+      "name": "applied",
+      "signature": "(to box: StampBox, in size: CGSize)"
+    },
+    {
+      "kind": "type",
+      "name": "PDFStampPlacementView",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(page location: PDFPageLocation, imageData: Data, renderedLongSide: CGFloat)"
+    },
+    {
+      "kind": "type",
+      "name": "CGSize",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "fraction",
+      "signature": "(of size: CGSize)"
+    }
+  ],
+  "decls_digest": "6701c56caae671a47e5e0b14a2afa72acddf7b1432561afdf06ba642e72ec1e3",
+  "markers": 0
+}

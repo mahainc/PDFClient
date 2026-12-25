@@ -39,6 +39,7 @@ let package = Package(
             dependencies: [
                 "PDFClient",
                 "PDFClientLive",
+                "PDFClientUI",
             ]
         ),
     ]

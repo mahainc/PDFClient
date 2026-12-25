@@ -55,6 +55,9 @@ public struct PDFPagesView: UIViewRepresentable {
         _ view: PDFView,
         context: Context
     ) {
+        if view.document?.documentURL != url {
+            view.document = PDFDocument(url: url)
+        }
         guard let jump, jump.id != context.coordinator.appliedJumpID else { return }
         context.coordinator.appliedJumpID = jump.id
         guard let page = view.document?.page(at: jump.pageIndex) else {

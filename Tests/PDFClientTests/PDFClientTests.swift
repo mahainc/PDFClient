@@ -143,6 +143,24 @@ struct PDFClientLiveTests {
         #expect(document.page(at: 0)?.annotations.isEmpty == false)
     }
 
+    @Test func burnedInStampReadsUprightOnAQuarterTurnedPage() async throws {
+        let source = try await makeScan(pageCount: 1)
+        let turned = file("turned")
+        try await client.edit(source, [.rotate(pageIndex: 0, by: .quarter)], turned)
+        let mediaBox = try #require(PDFDocument(url: turned)?.page(at: 0)?.bounds(for: .mediaBox))
+        let stamped = file("stamped")
+        let stamp = PDFClient.Stamp(
+            pageIndex: 0,
+            imageData: Fixture.topHalfRedImageData(),
+            bounds: mediaBox,
+            burnsIn: true
+        )
+        try await client.stamp(PDFClient.Source(url: turned), stamp, stamped)
+        let shown = try #require(await Fixture.shownPage(of: stamped))
+        #expect(shown.isRed(atHeightFraction: Fixture.upperSample))
+        #expect(!shown.isRed(atHeightFraction: Fixture.lowerSample))
+    }
+
     private func file(_ name: String) -> URL {
         folder.appendingPathComponent(name).appendingPathExtension("pdf")
     }
@@ -198,5 +216,67 @@ private enum Fixture {
             UIColor.white.setFill()
             context.fill(CGRect(origin: .zero, size: imageSize))
         }
+    }
+
+    // Inside the page's shown area once a landscape page is fitted into the square thumbnail.
+    static let upperSample: CGFloat = 0.3
+    static let lowerSample: CGFloat = 0.7
+    private static let stampSize = CGSize(width: 100, height: 100)
+    private static let thumbnailSize = CGSize(width: 200, height: 200)
+
+    static func topHalfRedImageData() -> Data {
+        UIGraphicsImageRenderer(size: stampSize).pngData { context in
+            UIColor.red.setFill()
+            context.fill(CGRect(x: 0, y: 0, width: stampSize.width, height: stampSize.height / 2))
+        }
+    }
+
+    @MainActor
+    static func shownPage(of url: URL) -> ShownPixels? {
+        guard let document = PDFDocument(url: url), let page = document.page(at: 0) else { return nil }
+        return ShownPixels(page.thumbnail(of: thumbnailSize, for: .mediaBox))
+    }
+}
+
+// The page as shown, read back pixel by pixel down its middle column.
+private struct ShownPixels {
+    let pixels: [UInt8]
+    let width: Int
+    let height: Int
+
+    private static let bytesPerPixel = 4
+    private static let strongChannel: UInt8 = 200
+    private static let weakChannel: UInt8 = 80
+
+    init?(_ image: UIImage) {
+        guard let cgImage = image.cgImage else { return nil }
+        let imageWidth = cgImage.width
+        let imageHeight = cgImage.height
+        var bitmap = [UInt8](repeating: 0, count: imageWidth * imageHeight * Self.bytesPerPixel)
+        let drawn = bitmap.withUnsafeMutableBytes { buffer in
+            let context = CGContext(
+                data: buffer.baseAddress,
+                width: imageWidth,
+                height: imageHeight,
+                bitsPerComponent: 8,
+                bytesPerRow: imageWidth * Self.bytesPerPixel,
+                space: CGColorSpaceCreateDeviceRGB(),
+                bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
+            )
+            context?.draw(cgImage, in: CGRect(x: 0, y: 0, width: imageWidth, height: imageHeight))
+            return context != nil
+        }
+        guard drawn else { return nil }
+        pixels = bitmap
+        width = imageWidth
+        height = imageHeight
+    }
+
+    // The bitmap's first row is the image's top row.
+    func isRed(atHeightFraction fraction: CGFloat) -> Bool {
+        let offset = (Int(CGFloat(height) * fraction) * width + width / 2) * Self.bytesPerPixel
+        let isRedStrong = pixels[offset] > Self.strongChannel
+        let areOthersWeak = pixels[offset + 1] < Self.weakChannel && pixels[offset + 2] < Self.weakChannel
+        return isRedStrong && areOthersWeak
     }
 }

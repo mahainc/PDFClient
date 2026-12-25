@@ -1,0 +1,48 @@
+{
+  "path": "Sources/PDFClientUI/StampBox.swift",
+  "history": [
+    {
+      "markers": 6,
+      "decls_digest": "854b75ac2cb4ddb16f729cab0b4785fe32137437ef39141736a7cf11d5d2e058"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "struct",
+      "name": "StampBox",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(imageSize: CGSize, pageSize: CGSize)"
+    },
+    {
+      "kind": "function",
+      "name": "frame",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "moved",
+      "signature": "(by translation: CGSize)"
+    },
+    {
+      "kind": "function",
+      "name": "scaled",
+      "signature": "(by factor: CGFloat)"
+    },
+    {
+      "kind": "function",
+      "name": "maximumWidth",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "keptOnPage",
+      "signature": "()"
+    }
+  ],
+  "decls_digest": "854b75ac2cb4ddb16f729cab0b4785fe32137437ef39141736a7cf11d5d2e058",
+  "markers": 6
+}

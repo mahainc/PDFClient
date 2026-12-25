@@ -1,0 +1,52 @@
+{
+  "path": "Sources/PDFClientUI/ShownPage.swift",
+  "history": [
+    {
+      "markers": 6,
+      "decls_digest": "74e5a04bde5750e4277195be0b5e011115e710e3d7a83c3df41d6b274dc404bb"
+    },
+    {
+      "markers": 0,
+      "decls_digest": "b8be01c1447010947e16718d4dc93f16267bdce6348f3200f355eac97fc7113e"
+    }
+  ],
+  "decls": [
+    {
+      "kind": "struct",
+      "name": "ShownPage",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(mediaBox: CGRect, rotation: Int)"
+    },
+    {
+      "kind": "function",
+      "name": "init",
+      "signature": "(_ page: PDFPage)"
+    },
+    {
+      "kind": "function",
+      "name": "size",
+      "signature": "()"
+    },
+    {
+      "kind": "function",
+      "name": "pageRect",
+      "signature": "(for frame: CGRect)"
+    },
+    {
+      "kind": "function",
+      "name": "pagePoint",
+      "signature": "(_ shown: CGPoint)"
+    },
+    {
+      "kind": "function",
+      "name": "isTurnedSideways",
+      "signature": "()"
+    }
+  ],
+  "decls_digest": "b8be01c1447010947e16718d4dc93f16267bdce6348f3200f355eac97fc7113e",
+  "markers": 0
+}

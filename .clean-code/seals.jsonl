@@ -288,3 +288,164 @@
 {"c": "N1:288099c5:f0824137", "d": "2026-12-24", "f": "decl", "k": "9dfb3943f4c7e4f4", "l": "swift", "p": "Sources/PDFClientLive/Sessions/Documents.swift", "x": 3}
 {"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-24", "f": "unit", "k": "e5da3dbe9f84b44d", "l": "swift", "p": "Sources/PDFClientLive/Sessions/Documents.swift", "x": 3}
 {"c": "N1:288099c5:f0824137", "d": "2026-12-24", "f": "decl", "k": "2d42bc8dfd37ea9e", "l": "swift", "p": "Sources/PDFClientLive/Sessions/Documents.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "23f917dc52a6bcc6", "l": "swift", "p": "Sources/PDFClientLive/Writer/ImageStamp.swift", "x": 3}
+{"c": "G8:774053fa:f0824137", "d": "2026-12-25", "f": "file", "k": "8eb800600b875f27", "l": "swift", "p": "Sources/PDFClientLive/Writer/ImageStamp.swift", "x": 3}
+{"c": "G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "b4bcc6c93d744d44", "l": "swift", "p": "Sources/PDFClientLive/Writer/ImageStamp.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "37f57d7975ffc87b", "l": "swift", "p": "Sources/PDFClientLive/Writer/ImageStamp.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "c63090c374e91c16", "l": "swift", "p": "Sources/PDFClientLive/Writer/ImageStamp.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "2b95ce63e551a700", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "ef2d3885b424adbe", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "a681d8cbe597f935", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "2c2e6df7d6a25e1c", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "1ff7a0715c69019a", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "f78701c82977f325", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "e7d9c7ff0625d4a4", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "c9e3792c1691aff8", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "69d5c88563b6086c", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "610effffa4d02ede", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "2f0ea97832e2f9ca", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "7c8523e41906ed8b", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "d45740e8802891c9", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "5f8f93aefab5ac7d", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G3:3f86759f:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "682bd99b64e915e9", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "15b57afe4c4132c1", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137 G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "3f54f2724add3e58", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "751d5e84b2356216", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "3950e66f09cb51d8", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G3:3f86759f:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "8b0629df775abfce", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "e2185647a7f74ddc", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "b171082311235bb8", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "6c7189a2a5e17af4", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G8:774053fa:f0824137", "d": "2026-12-25", "f": "file", "k": "4197f10c53383e0a", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "b8be01c144701094", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "66cec51c6ad6e20d", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "ee1ceee50c63882f", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G3:3f86759f:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "c9ac5d9ba63516ab", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "cce71ff7a3de5b43", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "c58b0e47db4cd8be", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "d8e5a573bcfc607a", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "6573de5ed075b691", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "2227c4233c09761f", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "f71c0fb09c2d483e", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "9a493869c3286409", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "0673e8fe44688b1f", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137 G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "d3e5f38a6c5428f3", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "cd27dd2a80220274", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "43e558ab93ee9b8b", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "9374b7004be5a626", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "0eaf9167a682b8cd", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "900ace39b8832ec9", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "4360b44e61aae095", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "dc8aa82569e8d5a1", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "c23d0b6c16e65a83", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "4a8cfa6c43c34139", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "5658e873410f1ff9", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "e7c1e8c31f4b0841", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "83dc8e480f47cdc5", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "bffe7f99fd849631", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "156d85ad59bbcc7a", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "1e59fef7fd6d4da2", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "55c40054dd621fe7", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "efd480dc30747f26", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "548378411748882e", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "548378411748882e", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "548378411748882e", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "b38523fc90910fe1", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "625e2f341b04c61a", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "64b1c9730072bdbd", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "5bf9e06ca94f2a03", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "768d2f1e1c7677a2", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "6c07c281b2c20270", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "caa50b09d2103db0", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "9c6d59e5cca41ad2", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "8f5baac51d94e621", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "459dedc2bd5ee55c", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "7d11275a4f2f5c01", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "71c551f4598f7871", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "2daf81b7e9f8a855", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "21d7ec65d58269e8", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "7990cd1bd93fc8d0", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "83526e917afe7a37", "l": "swift", "p": "Sources/PDFClientUI/PDFPagesView.swift", "x": 3}
+{"c": "G8:774053fa:f0824137", "d": "2026-12-25", "f": "file", "k": "a92a86d5fbd6dd4e", "l": "swift", "p": "Sources/PDFClientUI/PDFPagesView.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "f80f5d15d8e60aa0", "l": "swift", "p": "Sources/PDFClientUI/PDFPagesView.swift", "x": 3}
+{"c": "G8:774053fa:f0824137", "d": "2026-12-25", "f": "file", "k": "243907f9922fdf3b", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "dcb53723215721c8", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "ee9a0947628db561", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "40edb260fd134acb", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "a35201ec211de5c5", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "0dde97a0dd33b346", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "6a9853d9ec167ee4", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "e3c93fabcf633193", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "496dec1132608f0d", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "526add0c8aeead82", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "616467739be1d091", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "74172bfdc7a3317b", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "2b489c55b151056f", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "3647e963d08471e9", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "6e5e12bcd4a7f9c2", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "1cd9cc62232b7e68", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "a19f9def971182f2", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G3:3f86759f:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "3f208ba1ee74f715", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "26f1d1a178bba723", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "f97833a73cfd07f4", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "845b815fd34dab1e", "l": "swift", "p": "Sources/PDFClientUI/PDFStampPlacementView.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "ac46ac5674c9019b", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "2458104def44ec81", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "4aea0e676cf6e462", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "aab8a6c669309a8d", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "2ad682e977cab568", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "3424e62530ee5acb", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "d0499f391701f897", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "4e6b32aa4e6ec0bf", "l": "swift", "p": "Sources/PDFClientUI/ShownPage.swift", "x": 3}
+{"c": "G8:774053fa:f0824137", "d": "2026-12-25", "f": "file", "k": "f85493c930c132f1", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "893eaf9501861472", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "fbc5bf832da812aa", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "973eeaee8d1ccd48", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "e350733387f2aa2a", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "3857a3376ba5d951", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "f4d3cdc4883c3568", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "53ae25b3c293e1be", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "bbc54a40f6d80ee9", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "ecc4595a4cc11d20", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G3:3f86759f:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "47eae2957213dadd", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "4636a38d41ada83c", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "dceab549a6962554", "l": "swift", "p": "Sources/PDFClientUI/SignaturePad.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "8ed79ff2b9d4853f", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "G8:774053fa:f0824137", "d": "2026-12-25", "f": "file", "k": "266a26ef668e54e4", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "854b75ac2cb4ddb1", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "a5b9de195d9a1f43", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "df64aca28842379f", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G3:3f86759f:f0824137 G31:b457d23b:-", "d": "2026-12-25", "f": "unit", "k": "1a773070dfe218d3", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "06fc43f6a46a12b7", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "G2:291775ba:- G20:3dfee355:- G26:12a39105:f0824137 G3:3f86759f:f0824137 G30:3e45f1d7:f0824137 G31:b457d23b:- N7:d8bb88a8:f0824137", "d": "2026-12-25", "f": "unit", "k": "45b8d18fc63274cf", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "19227f803ecff463", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "G34:80d78a22:f0824137", "d": "2026-12-25", "f": "body", "k": "b0816c439b10db61", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "2a33be197cab2035", "l": "swift", "p": "Sources/PDFClientUI/StampBox.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "475739f04ecd141e", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "8dc4c56232d035e8", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "bbf4b41c716c6d32", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "a0b8d4c205858186", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "b6de9896560f2fca", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "31fab97f9ac5e591", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "b6a0f56cc3c65baa", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "f21896398e422d00", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "C2:0ff47188:- C4:3dca246b:f0824137", "d": "2026-12-25", "f": "body", "k": "48262dc8e84a9a2e", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "48262dc8e84a9a2e", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "48262dc8e84a9a2e", "l": "swift", "p": "Tests/PDFClientTests/PDFClientTests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "e1810a2dce6c591e", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "619aa035bf8bdf51", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "7634bbc19f3929d6", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "151b6ae090b19394", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "a85782b839577b14", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "e20a1f82d21bcb32", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "3f1f4475902d82fe", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "26304aa5176df12e", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "d49daa9b15f120b7", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "9fa151168ba7163f", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "2a99ec85b279c073", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "adbf2107f5be4cbd", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "adbf2107f5be4cbd", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "c358cc1704145003", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "6599474e9d613a6d", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "N1:288099c5:f0824137", "d": "2026-12-25", "f": "decl", "k": "f1bdd221c53b52b8", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
+{"c": "G3:3f86759f:f0824137", "d": "2026-12-25", "f": "unit", "k": "f1bdd221c53b52b8", "l": "swift", "p": "Tests/PDFClientTests/PDFClientUITests.swift", "x": 3}
